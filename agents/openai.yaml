@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tech X Writer"
+  short_description: "Rewrite links or drafts as natural Chinese tech X posts."
+  default_prompt: "Use $tech-x-writer to turn this link or draft into a natural Chinese tech-blogger-style X post."
